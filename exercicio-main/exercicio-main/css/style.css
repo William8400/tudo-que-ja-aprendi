@@ -146,7 +146,7 @@
 }
 
 #nivel_suco {
-    background-color: aqua;
+    
     height: 800px;
 
     display: grid;
@@ -157,10 +157,7 @@
     align-items: center;
 }
 
-.Suco {
-    background-color: blue;
-    height: 700px;
-}
+
 
 
 
