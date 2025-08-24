@@ -1,0 +1,26 @@
+/* width style color */
+
+
+/* eixo X eixo Y esfumaçado cor */
+/* box-shadow: 15px 0px 15px rgba(0, 0, 0, 0.5); */
+/* Estruturar o leoiaute com Grid */
+
+
+    /* transition: 2s; */
+    
+    /*
+    background-image: url('/midias/img/william.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+    Efeito parallax - imagem parada na rolagem 
+
+
+    Plano de fundo com gradiente linear - (ângulo , cor , cor)
+    background: linear-gradient(50deg, blue, var(--cor_primaria));*/
+
+    /* plano de fundo com gradient radial - (cor cor cor )  */
+
+    /* background: radial-gradient(rgb(255, 255, 255) ,var(--cor_primaria)); */
+    

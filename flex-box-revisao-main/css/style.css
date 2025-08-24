@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* section{ 
+    background-color: bisque;
+
+    display: flex;
+
+    justify-content: center;/*   horizontal (esquerda direita)  
+    align-items: center; /*   vertical (cima/baixo) 
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+div{
+    background-color: brown;
+
+    height: 200px;
+    width: 200px;
+
+    border: 3px solid white;
+
+}*/
+
+section{
+    background-color: bisque;
+    height: 100vh;
+
+    display: flex;
+
+    padding: 10px;
+    gap: 10px;
+
+
+}
+
+div{
+    height: 200px;
+    
+    border: 1px solid white;
+    background-color: brown;
+}
+
+#bloco1{
+    /* grow shrink basis */
+    flex: 1 1 200px;
+}
+
+#bloco2{
+    flex: 6 1 200px;
+}
+
+
+
+
